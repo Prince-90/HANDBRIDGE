@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="GestureTest">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/GestureTest.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

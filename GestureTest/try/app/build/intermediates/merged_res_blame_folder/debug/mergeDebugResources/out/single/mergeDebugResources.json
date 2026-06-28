@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_live_pill.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_live_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_bottom_panel.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_bottom_panel.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_ic_mic.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\ic_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_ic_clear.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\ic_clear.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_beta_badge.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_beta_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_pill_pink.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_pill_pink.xml"
+    },
+    {
+        "merged": "com.example.gesturetest.app-debug-33:/drawable_bg_btn_pink.xml.flat",
+        "source": "com.example.gesturetest.app-main-35:/drawable/bg_btn_pink.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_circle_dark.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_circle_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_home_glow_circle.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_home_glow_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_circle_pink.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_circle_pink.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-debug-33:\\layout_activity_speech.xml.flat",
+        "source": "C:\\Users\\smits\\.gradle\\daemon\\8.6\\com.example.gesturetest.app-main-35:\\layout\\activity_speech.xml"
+    }
+]
